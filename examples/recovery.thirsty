@@ -1,0 +1,8 @@
+module recovery: governed
+
+glass verify(n: Int) -> Int effects [] {
+    thirsty (n < 1) { throw "bad quantity" }
+    return n
+}
+spillage { pour verify(0) } error { pour "cannot accept input" }
+pour "ready"

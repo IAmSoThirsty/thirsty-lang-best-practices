@@ -1,0 +1,8 @@
+{
+  "id": "recovery-output-denied",
+  "program": "recovery.thirsty",
+  "policy": "deny.tarl",
+  "expected_exit": 2,
+  "stderr_contains": "governance denied: write stdout",
+  "stdout": ""
+}

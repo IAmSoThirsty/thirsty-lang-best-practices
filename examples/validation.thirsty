@@ -1,0 +1,7 @@
+module validation: governed
+
+glass validate(qty: Int) -> String effects [] {
+    thirsty (qty < 1 or qty > 100) { return "invalid quantity" }
+    return "accepted"
+}
+for qty in [0, 1, 100, 101] { pour validate(qty) }

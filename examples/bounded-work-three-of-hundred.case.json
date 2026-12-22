@@ -1,0 +1,7 @@
+{
+  "id": "bounded-work-three-of-hundred",
+  "program": "bounded-work.thirsty",
+  "policy": "iter.tarl",
+  "stdout": "6\n3\n",
+  "expected_exit": 0
+}

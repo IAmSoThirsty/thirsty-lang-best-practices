@@ -1,0 +1,7 @@
+{
+  "id": "observer-ordered",
+  "program": "observer.thirsty",
+  "stdout": "5\n40\n",
+  "expected_exit": 0,
+  "policy": "stdout.tarl"
+}

@@ -1,0 +1,12 @@
+module observer: governed
+
+glass summary(value: Int) -> Int effects [] { return value + 1 }
+glass scale(value: Int) -> Int effects [] { return value * 10 }
+glass notify(event, listeners) {
+    drink results = []
+    for listener in listeners { push(results, listener(event)) }
+    return results
+}
+drink results = notify(4, [summary, scale])
+pour results[0]
+pour results[1]

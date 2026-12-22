@@ -1,0 +1,7 @@
+{
+  "id": "recovery-domain-error",
+  "program": "recovery.thirsty",
+  "stdout": "cannot accept input\nready\n",
+  "expected_exit": 0,
+  "policy": "stdout.tarl"
+}

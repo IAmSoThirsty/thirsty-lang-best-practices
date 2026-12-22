@@ -1,0 +1,11 @@
+module testing_contracts: governed
+
+import "thirst::test" as test
+glass capped(n: Int) -> Int effects [] {
+    thirsty (n > 10) { return 10 }
+    return n
+}
+test.assert_eq(capped(9), 9)
+test.assert_eq(capped(10), 10)
+test.assert_eq(capped(11), 10)
+test.it("checked")

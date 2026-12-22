@@ -1,0 +1,14 @@
+module bounded_work: governed
+
+import "thirst::iter" as iter
+drink mut produced = 0
+glass* source() -> Unfold[Int] {
+    refill (produced < 100) {
+        produced = produced + 1
+        yield produced
+    }
+}
+drink mut sum = 0
+for value in iter.take(source(), 3) { sum = sum + value }
+pour sum
+pour produced

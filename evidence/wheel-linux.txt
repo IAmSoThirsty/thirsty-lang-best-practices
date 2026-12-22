@@ -1,0 +1,11 @@
+PASS bounded-work-three-of-hundred
+PASS factory-independent
+PASS observer-ordered
+PASS pure-transform-denied-output
+PASS pure-transform-known-value
+PASS recovery-domain-error
+PASS recovery-output-denied
+PASS single-instance-shares-instance
+PASS testing-contracts-assertions
+PASS validation-bounds
+pass=10 fail=0 timeout=0

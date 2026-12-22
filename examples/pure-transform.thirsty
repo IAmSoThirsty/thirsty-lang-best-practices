@@ -1,0 +1,7 @@
+module pure_transform: governed
+
+glass total(qty: Int, unit_cents: Int) -> Int effects [] {
+    return qty * unit_cents
+}
+drink amount = total(3, 250)
+pour amount

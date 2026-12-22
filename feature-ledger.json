@@ -1,0 +1,388 @@
+[
+  {
+    "schema": "FLS-1",
+    "id": "TL-BESTPRACTICES-0001",
+    "repository": "IAmSoThirsty/thirsty-lang-best-practices",
+    "owner": "Thirsty",
+    "title": "Bounded work",
+    "contract": "Run the documented bounded-work example under the pinned 0.9.25 runtime.",
+    "source_refs": [
+      {
+        "kind": "release",
+        "ref": "TL0925-C1",
+        "locator": "FREEZE.json"
+      },
+      {
+        "kind": "source",
+        "ref": "clean-rebuild",
+        "locator": "examples/bounded-work.md"
+      }
+    ],
+    "acceptance": [
+      {
+        "case_id": "PROD.BP.BOUNDED-WORK-THREE-OF-HUNDRED",
+        "expected": "exit 0; stdout '6\\n3\\n'",
+        "mode": "offline"
+      }
+    ],
+    "status": "VERIFIED",
+    "platform_gates": [
+      {
+        "profile": "linux-reference-wheel",
+        "required": true,
+        "result": "PASS",
+        "receipt_ref": "evidence/wheel-linux.txt"
+      },
+      {
+        "profile": "linux-reference-source-tag",
+        "required": true,
+        "result": "PASS",
+        "receipt_ref": "evidence/source-tag-linux.txt"
+      }
+    ],
+    "evidence_refs": [
+      "evidence/wheel-linux.txt",
+      "evidence/source-tag-linux.txt"
+    ],
+    "retirement": null
+  },
+  {
+    "schema": "FLS-1",
+    "id": "TL-BESTPRACTICES-0002",
+    "repository": "IAmSoThirsty/thirsty-lang-best-practices",
+    "owner": "Thirsty",
+    "title": "Factory",
+    "contract": "Run the documented factory example under the pinned 0.9.25 runtime.",
+    "source_refs": [
+      {
+        "kind": "release",
+        "ref": "TL0925-C1",
+        "locator": "FREEZE.json"
+      },
+      {
+        "kind": "source",
+        "ref": "clean-rebuild",
+        "locator": "examples/factory.md"
+      }
+    ],
+    "acceptance": [
+      {
+        "case_id": "PROD.BP.FACTORY-INDEPENDENT",
+        "expected": "exit 0; stdout 'ready\\nnew\\n'",
+        "mode": "offline"
+      }
+    ],
+    "status": "VERIFIED",
+    "platform_gates": [
+      {
+        "profile": "linux-reference-wheel",
+        "required": true,
+        "result": "PASS",
+        "receipt_ref": "evidence/wheel-linux.txt"
+      },
+      {
+        "profile": "linux-reference-source-tag",
+        "required": true,
+        "result": "PASS",
+        "receipt_ref": "evidence/source-tag-linux.txt"
+      }
+    ],
+    "evidence_refs": [
+      "evidence/wheel-linux.txt",
+      "evidence/source-tag-linux.txt"
+    ],
+    "retirement": null
+  },
+  {
+    "schema": "FLS-1",
+    "id": "TL-BESTPRACTICES-0003",
+    "repository": "IAmSoThirsty/thirsty-lang-best-practices",
+    "owner": "Thirsty",
+    "title": "Observer",
+    "contract": "Run the documented observer example under the pinned 0.9.25 runtime.",
+    "source_refs": [
+      {
+        "kind": "release",
+        "ref": "TL0925-C1",
+        "locator": "FREEZE.json"
+      },
+      {
+        "kind": "source",
+        "ref": "clean-rebuild",
+        "locator": "examples/observer.md"
+      }
+    ],
+    "acceptance": [
+      {
+        "case_id": "PROD.BP.OBSERVER-ORDERED",
+        "expected": "exit 0; stdout '5\\n40\\n'",
+        "mode": "offline"
+      }
+    ],
+    "status": "VERIFIED",
+    "platform_gates": [
+      {
+        "profile": "linux-reference-wheel",
+        "required": true,
+        "result": "PASS",
+        "receipt_ref": "evidence/wheel-linux.txt"
+      },
+      {
+        "profile": "linux-reference-source-tag",
+        "required": true,
+        "result": "PASS",
+        "receipt_ref": "evidence/source-tag-linux.txt"
+      }
+    ],
+    "evidence_refs": [
+      "evidence/wheel-linux.txt",
+      "evidence/source-tag-linux.txt"
+    ],
+    "retirement": null
+  },
+  {
+    "schema": "FLS-1",
+    "id": "TL-BESTPRACTICES-0004",
+    "repository": "IAmSoThirsty/thirsty-lang-best-practices",
+    "owner": "Thirsty",
+    "title": "Pure transform",
+    "contract": "Run the documented pure-transform example under the pinned 0.9.25 runtime.",
+    "source_refs": [
+      {
+        "kind": "release",
+        "ref": "TL0925-C1",
+        "locator": "FREEZE.json"
+      },
+      {
+        "kind": "source",
+        "ref": "clean-rebuild",
+        "locator": "examples/pure-transform.md"
+      }
+    ],
+    "acceptance": [
+      {
+        "case_id": "PROD.BP.PURE-TRANSFORM-DENIED-OUTPUT",
+        "expected": "exit 2; stdout ''",
+        "mode": "offline"
+      },
+      {
+        "case_id": "PROD.BP.PURE-TRANSFORM-KNOWN-VALUE",
+        "expected": "exit 0; stdout '750\\n'",
+        "mode": "offline"
+      }
+    ],
+    "status": "VERIFIED",
+    "platform_gates": [
+      {
+        "profile": "linux-reference-wheel",
+        "required": true,
+        "result": "PASS",
+        "receipt_ref": "evidence/wheel-linux.txt"
+      },
+      {
+        "profile": "linux-reference-source-tag",
+        "required": true,
+        "result": "PASS",
+        "receipt_ref": "evidence/source-tag-linux.txt"
+      }
+    ],
+    "evidence_refs": [
+      "evidence/wheel-linux.txt",
+      "evidence/source-tag-linux.txt"
+    ],
+    "retirement": null
+  },
+  {
+    "schema": "FLS-1",
+    "id": "TL-BESTPRACTICES-0005",
+    "repository": "IAmSoThirsty/thirsty-lang-best-practices",
+    "owner": "Thirsty",
+    "title": "Recovery",
+    "contract": "Run the documented recovery example under the pinned 0.9.25 runtime.",
+    "source_refs": [
+      {
+        "kind": "release",
+        "ref": "TL0925-C1",
+        "locator": "FREEZE.json"
+      },
+      {
+        "kind": "source",
+        "ref": "clean-rebuild",
+        "locator": "examples/recovery.md"
+      }
+    ],
+    "acceptance": [
+      {
+        "case_id": "PROD.BP.RECOVERY-DOMAIN-ERROR",
+        "expected": "exit 0; stdout 'cannot accept input\\nready\\n'",
+        "mode": "offline"
+      },
+      {
+        "case_id": "PROD.BP.RECOVERY-OUTPUT-DENIED",
+        "expected": "exit 2; stdout ''",
+        "mode": "offline"
+      }
+    ],
+    "status": "VERIFIED",
+    "platform_gates": [
+      {
+        "profile": "linux-reference-wheel",
+        "required": true,
+        "result": "PASS",
+        "receipt_ref": "evidence/wheel-linux.txt"
+      },
+      {
+        "profile": "linux-reference-source-tag",
+        "required": true,
+        "result": "PASS",
+        "receipt_ref": "evidence/source-tag-linux.txt"
+      }
+    ],
+    "evidence_refs": [
+      "evidence/wheel-linux.txt",
+      "evidence/source-tag-linux.txt"
+    ],
+    "retirement": null
+  },
+  {
+    "schema": "FLS-1",
+    "id": "TL-BESTPRACTICES-0006",
+    "repository": "IAmSoThirsty/thirsty-lang-best-practices",
+    "owner": "Thirsty",
+    "title": "Single instance",
+    "contract": "Run the documented single-instance example under the pinned 0.9.25 runtime.",
+    "source_refs": [
+      {
+        "kind": "release",
+        "ref": "TL0925-C1",
+        "locator": "FREEZE.json"
+      },
+      {
+        "kind": "source",
+        "ref": "clean-rebuild",
+        "locator": "examples/single-instance.md"
+      }
+    ],
+    "acceptance": [
+      {
+        "case_id": "PROD.BP.SINGLE-INSTANCE-SHARES-INSTANCE",
+        "expected": "exit 0; stdout '7\\n5\\n5\\n'",
+        "mode": "offline"
+      }
+    ],
+    "status": "VERIFIED",
+    "platform_gates": [
+      {
+        "profile": "linux-reference-wheel",
+        "required": true,
+        "result": "PASS",
+        "receipt_ref": "evidence/wheel-linux.txt"
+      },
+      {
+        "profile": "linux-reference-source-tag",
+        "required": true,
+        "result": "PASS",
+        "receipt_ref": "evidence/source-tag-linux.txt"
+      }
+    ],
+    "evidence_refs": [
+      "evidence/wheel-linux.txt",
+      "evidence/source-tag-linux.txt"
+    ],
+    "retirement": null
+  },
+  {
+    "schema": "FLS-1",
+    "id": "TL-BESTPRACTICES-0007",
+    "repository": "IAmSoThirsty/thirsty-lang-best-practices",
+    "owner": "Thirsty",
+    "title": "Testing contracts",
+    "contract": "Run the documented testing-contracts example under the pinned 0.9.25 runtime.",
+    "source_refs": [
+      {
+        "kind": "release",
+        "ref": "TL0925-C1",
+        "locator": "FREEZE.json"
+      },
+      {
+        "kind": "source",
+        "ref": "clean-rebuild",
+        "locator": "examples/testing-contracts.md"
+      }
+    ],
+    "acceptance": [
+      {
+        "case_id": "PROD.BP.TESTING-CONTRACTS-ASSERTIONS",
+        "expected": "exit 0; stdout '    \u2713 checked\\n'",
+        "mode": "offline"
+      }
+    ],
+    "status": "VERIFIED",
+    "platform_gates": [
+      {
+        "profile": "linux-reference-wheel",
+        "required": true,
+        "result": "PASS",
+        "receipt_ref": "evidence/wheel-linux.txt"
+      },
+      {
+        "profile": "linux-reference-source-tag",
+        "required": true,
+        "result": "PASS",
+        "receipt_ref": "evidence/source-tag-linux.txt"
+      }
+    ],
+    "evidence_refs": [
+      "evidence/wheel-linux.txt",
+      "evidence/source-tag-linux.txt"
+    ],
+    "retirement": null
+  },
+  {
+    "schema": "FLS-1",
+    "id": "TL-BESTPRACTICES-0008",
+    "repository": "IAmSoThirsty/thirsty-lang-best-practices",
+    "owner": "Thirsty",
+    "title": "Validation",
+    "contract": "Run the documented validation example under the pinned 0.9.25 runtime.",
+    "source_refs": [
+      {
+        "kind": "release",
+        "ref": "TL0925-C1",
+        "locator": "FREEZE.json"
+      },
+      {
+        "kind": "source",
+        "ref": "clean-rebuild",
+        "locator": "examples/validation.md"
+      }
+    ],
+    "acceptance": [
+      {
+        "case_id": "PROD.BP.VALIDATION-BOUNDS",
+        "expected": "exit 0; stdout 'invalid quantity\\naccepted\\naccepted\\ninvalid quantity\\n'",
+        "mode": "offline"
+      }
+    ],
+    "status": "VERIFIED",
+    "platform_gates": [
+      {
+        "profile": "linux-reference-wheel",
+        "required": true,
+        "result": "PASS",
+        "receipt_ref": "evidence/wheel-linux.txt"
+      },
+      {
+        "profile": "linux-reference-source-tag",
+        "required": true,
+        "result": "PASS",
+        "receipt_ref": "evidence/source-tag-linux.txt"
+      }
+    ],
+    "evidence_refs": [
+      "evidence/wheel-linux.txt",
+      "evidence/source-tag-linux.txt"
+    ],
+    "retirement": null
+  }
+]

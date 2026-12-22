@@ -1,0 +1,7 @@
+{
+  "id": "factory-independent",
+  "program": "factory.thirsty",
+  "stdout": "ready\nnew\n",
+  "expected_exit": 0,
+  "policy": "stdout.tarl"
+}

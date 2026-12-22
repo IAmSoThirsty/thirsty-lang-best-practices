@@ -1,0 +1,10 @@
+module single_instance: governed
+
+glass reserve(state: Dict[String, Int], qty: Int) -> Int effects [] {
+    state["left"] = state["left"] - qty
+    return state["left"]
+}
+drink shared: Dict[String, Int] = {"left":10}
+pour reserve(shared, 3)
+pour reserve(shared, 2)
+pour shared["left"]

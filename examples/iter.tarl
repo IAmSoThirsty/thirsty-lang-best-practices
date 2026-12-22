@@ -1,0 +1,3 @@
+when action == "import" and target == "thirst::iter" => ALLOW
+when action == "write" and target == "stdout" => ALLOW
+when true => DENY

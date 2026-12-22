@@ -1,0 +1,10 @@
+module factory: governed
+
+glass account(label: String) -> Dict[String, String] effects [] {
+    return {"label":label,"status":"new"}
+}
+drink one = account("alpha")
+drink two = account("beta")
+one["status"] = "ready"
+pour one["status"]
+pour two["status"]

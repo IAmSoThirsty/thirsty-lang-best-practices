@@ -1,0 +1,7 @@
+{
+  "id": "validation-bounds",
+  "program": "validation.thirsty",
+  "stdout": "invalid quantity\naccepted\naccepted\ninvalid quantity\n",
+  "expected_exit": 0,
+  "policy": "stdout.tarl"
+}

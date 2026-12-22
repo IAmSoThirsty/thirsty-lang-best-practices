@@ -1,0 +1,7 @@
+{
+  "id": "testing-contracts-assertions",
+  "program": "testing-contracts.thirsty",
+  "policy": "test.tarl",
+  "stdout": "    ✓ checked\n",
+  "expected_exit": 0
+}

@@ -1,0 +1,7 @@
+{
+  "id": "pure-transform-known-value",
+  "program": "pure-transform.thirsty",
+  "stdout": "750\n",
+  "expected_exit": 0,
+  "policy": "stdout.tarl"
+}
